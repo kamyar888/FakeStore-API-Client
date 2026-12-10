@@ -1,0 +1,7 @@
+name: david morrison
+address: kilcoole - Lovers Ln - پلاک 7267
+email: morrison@gmail.com
+products:
+Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops - 109.95 - men's clothing - 81fPKd-2AYL._AC_SL1500_t.png - count: 2
+WD 2TB Elements Portable External Hard Drive - USB 3.0  - 64 - electronics - 61IBBVJvSDL._AC_SY879_t.png - count: 1
+total price: 283.90

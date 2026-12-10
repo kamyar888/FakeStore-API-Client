@@ -1,0 +1,8 @@
+name: john doe
+address: kilcoole - new road - پلاک 7682
+email: john@gmail.com
+products:
+Mens Casual Premium Slim Fit T-Shirts  - 22.3 - men's clothing - 71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png - count: 4
+Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops - 109.95 - men's clothing - 81fPKd-2AYL._AC_SL1500_t.png - count: 10
+John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet - 695 - jewelery - 71pWzhdJNwL._AC_UL640_QL65_ML3_t.png - count: 2
+total price: 2578.70
